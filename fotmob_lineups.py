@@ -27,8 +27,7 @@ REPOS = {
     "fotmob-ligas-europa": {"eredivisie": 57, "belgium": 40, "austria": 38, "switzerland": 69, "croatia": 252,
                             "serbia": 182, "greece": 135, "turkey": 71, "championship": 48, "bundesliga2": 146,
                             "ligue2": 110, "scotland": 64},
-    "fotmob-ligas-este": {"romania": 189, "hungary": 212, "bulgaria": 270, "slovenia": 173, "cyprus": 136,
-                          "ukraine": 441},
+    "fotmob-ligas-este": {"romania": 189},
 }
 OUT = "data"
 MAX_NEW = 2500  # tope de partidos nuevos por ejecución

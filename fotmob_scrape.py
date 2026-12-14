@@ -20,11 +20,8 @@ from curl_cffi import requests
 # Para desactivarla: pon # delante.
 LEAGUES = {
     "romania":   (189, "liga-i"),
-    "hungary":   (212, "nb-i"),
-    "bulgaria":  (270, "first-professional-league"),
-    "slovenia":  (173, "prva-liga"),
-    "cyprus":    (136, "1-division"),
-    "ukraine":   (441, "premier-league"),
+    # Hungría (212), Bulgaria (270), Eslovenia (173), Chipre (136) y Ucrania (441): FotMob solo da goles,
+    # asistencias y tarjetas, sin las métricas que usa la app. Se pueden volver a añadir si FotMob las amplía.
 }
 # ---------------------------------------------------------------------------
 
