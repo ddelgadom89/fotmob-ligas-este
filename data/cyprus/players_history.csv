@@ -1,0 +1,251 @@
+fecha,season,player_id,player,team_id,team,minutes,matches,goals,red_card,yellow_card,goals_sub,red_card_sub,yellow_card_sub
+2026-12-14,2026/2027,570360,Anderson Correia,2136,Aris Limassol,0,4,,1.0,4.0,,4.0,1.0
+2026-12-14,2026/2027,1187435,Diogo Gomes,2134,AEL Limassol,0,4,2.0,1.0,4.0,0.0,4.0,1.0
+2026-12-14,2026/2027,1135659,Luiyi de Lucas,1075325,Krasava Ypsonas FC,0,4,1.0,1.0,4.0,0.0,4.0,1.0
+2026-12-14,2026/2027,1265724,Werton,2136,Aris Limassol,0,4,1.0,1.0,4.0,0.0,4.0,1.0
+2026-12-14,2026/2027,484535,Alastair Reynolds,468676,Karmiotissa,0,3,1.0,1.0,3.0,0.0,3.0,1.0
+2026-12-14,2026/2027,692996,Brahim Konaté,8590,Nea Salamis,0,3,,1.0,3.0,,3.0,1.0
+2026-12-14,2026/2027,712856,Curtis Yebli,468676,Karmiotissa,0,3,1.0,1.0,3.0,0.0,3.0,1.0
+2026-12-14,2026/2027,611840,Dálcio,8621,APOEL Nicosia,0,3,1.0,1.0,3.0,0.0,3.0,1.0
+2026-12-14,2026/2027,1387410,Michalis Panagidis,1075325,Krasava Ypsonas FC,0,3,,1.0,3.0,,3.0,1.0
+2026-12-14,2026/2027,749484,Quina,2137,Pafos FC,0,3,2.0,1.0,3.0,0.0,3.0,1.0
+2026-12-14,2026/2027,848820,Sotiris Fiakas,1282231,Omonia 29 Maiou,0,3,1.0,1.0,3.0,0.0,3.0,1.0
+2026-12-14,2026/2027,533112,Clifford Aboagye,6243,Anorthosis,0,2,1.0,1.0,2.0,0.0,2.0,1.0
+2026-12-14,2026/2027,1694721,Gustavo Pajé,2136,Aris Limassol,0,2,2.0,1.0,2.0,0.0,2.0,1.0
+2026-12-14,2026/2027,640225,Joan Sastre,8621,APOEL Nicosia,0,2,1.0,1.0,2.0,0.0,2.0,1.0
+2026-12-14,2026/2027,361768,Cafú,2134,AEL Limassol,0,1,,1.0,1.0,,1.0,1.0
+2026-12-14,2026/2027,1798757,Julio Cesar,468676,Karmiotissa,0,1,,1.0,1.0,,1.0,1.0
+2026-12-14,2026/2027,414552,Karol Angielski,8590,Nea Salamis,0,1,1.0,1.0,1.0,0.0,1.0,1.0
+2026-12-14,2026/2027,657906,Vernon De Marco,154798,Omonia Aradippou,0,1,1.0,1.0,1.0,0.0,1.0,1.0
+2026-12-14,2026/2027,312791,Yoëll van Nieff,6243,Anorthosis,0,1,,1.0,1.0,,1.0,1.0
+2026-12-14,2026/2027,1902749,Jad Smaira,468676,Karmiotissa,0,1,,1.0,,,0.0,
+2026-12-14,2026/2027,527562,Július Szöke,2134,AEL Limassol,0,1,,1.0,,,0.0,
+2026-12-14,2026/2027,1404583,Rody Junior Effaghe,2136,Aris Limassol,0,10,13.0,,1.0,2.0,,0.0
+2026-12-14,2026/2027,744960,Samuel Grandsir,8590,Nea Salamis,0,7,8.0,,3.0,1.0,,0.0
+2026-12-14,2026/2027,412068,Loïs Diony,8044,Omonia Nicosia,0,6,7.0,,2.0,1.0,,0.0
+2026-12-14,2026/2027,254609,Fabricio Pedrozo,8621,APOEL Nicosia,0,5,7.0,,1.0,4.0,,0.0
+2026-12-14,2026/2027,788508,Steve Ambri,1282231,Omonia 29 Maiou,0,6,6.0,,6.0,0.0,,0.0
+2026-12-14,2026/2027,200628,Anastasios Bakasetas,8621,APOEL Nicosia,0,5,6.0,,3.0,1.0,,0.0
+2026-12-14,2026/2027,525933,Panagiotis Kinigopouls,5771,Olympiakos Nicosia,0,3,5.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,214450,Rafael Lopes,6243,Anorthosis,0,5,5.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,466826,Riad Bajić,7797,AEK Larnaca,0,5,5.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,407978,Brandon,8003,Apollon Limassol,0,4,5.0,,4.0,1.0,,0.0
+2026-12-14,2026/2027,302912,Garry Rodrigues,8003,Apollon Limassol,0,5,5.0,,1.0,1.0,,0.0
+2026-12-14,2026/2027,1338320,Lelê,2137,Pafos FC,0,4,5.0,,1.0,1.0,,0.0
+2026-12-14,2026/2027,512017,Alen Ožbolt,8003,Apollon Limassol,0,4,5.0,,,2.0,,
+2026-12-14,2026/2027,672084,Luther Singh,2134,AEL Limassol,0,4,4.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,693431,Nicolás Andereggen,7797,AEK Larnaca,0,4,4.0,,,0.0,,
+2026-12-14,2026/2027,1669427,Stijn Middendorp,6243,Anorthosis,0,3,4.0,,,0.0,,
+2026-12-14,2026/2027,876734,Anderson Silva,2137,Pafos FC,0,4,4.0,,,1.0,,
+2026-12-14,2026/2027,1357400,Zanos Savva,5771,Olympiakos Nicosia,0,4,4.0,,2.0,1.0,,0.0
+2026-12-14,2026/2027,469806,Amor Layouni,7797,AEK Larnaca,0,3,3.0,,,0.0,,
+2026-12-14,2026/2027,1258756,Atanas Trică,7797,AEK Larnaca,0,3,3.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,1786733,Bogdan Petrović,154798,Omonia Aradippou,0,3,3.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,905969,Christos Giousis,8590,Nea Salamis,0,3,3.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,884395,Geoffrey Chinedu,2134,AEL Limassol,0,3,3.0,,,0.0,,
+2026-12-14,2026/2027,1057179,Marquinhos,8621,APOEL Nicosia,0,3,3.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,1218262,Miłosz Matysik,2136,Aris Limassol,0,3,3.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,775358,Rashaan Fernandes,1282231,Omonia 29 Maiou,0,3,3.0,,,0.0,,
+2026-12-14,2026/2027,595299,Yassine Bahassa,1075325,Krasava Ypsonas FC,0,3,3.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,1092967,Panagiotis Louka,8590,Nea Salamis,0,3,3.0,,1.0,1.0,,0.0
+2026-12-14,2026/2027,302696,Kiko,6243,Anorthosis,0,3,3.0,,2.0,2.0,,0.0
+2026-12-14,2026/2027,850006,Daniel Escriche,8003,Apollon Limassol,0,3,2.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,816190,Darío Poveda,8590,Nea Salamis,0,2,2.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,620122,Djordje Ivanović,7797,AEK Larnaca,0,2,2.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,535942,Ewandro,8044,Omonia Nicosia,0,2,2.0,,,0.0,,
+2026-12-14,2026/2027,1642860,Fergus Tierney,1282231,Omonia 29 Maiou,0,3,2.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,178538,Filip Djuricic,8621,APOEL Nicosia,0,2,2.0,,,0.0,,
+2026-12-14,2026/2027,531047,Florin Tănase,8044,Omonia Nicosia,0,3,2.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,759823,Iké Ugbo,8003,Apollon Limassol,0,2,2.0,,,0.0,,
+2026-12-14,2026/2027,1185328,Jair Tavares,2134,AEL Limassol,0,2,2.0,,,0.0,,
+2026-12-14,2026/2027,748381,Joel Asoro,8003,Apollon Limassol,0,2,2.0,,,0.0,,
+2026-12-14,2026/2027,1555049,Jonatás Noro,2137,Pafos FC,0,2,2.0,,,0.0,,
+2026-12-14,2026/2027,282182,Konstantinos Stafylidis,8621,APOEL Nicosia,0,3,2.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,541825,Lubomír Šatka,8044,Omonia Nicosia,0,2,2.0,,,0.0,,
+2026-12-14,2026/2027,630495,Luuk Brouwers,8044,Omonia Nicosia,0,2,2.0,,,0.0,,
+2026-12-14,2026/2027,857667,Mateo Marić,8044,Omonia Nicosia,0,4,2.0,,4.0,0.0,,0.0
+2026-12-14,2026/2027,261597,Muamer Tanković,8044,Omonia Nicosia,0,2,2.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,846073,Patrick Luan,468676,Karmiotissa,0,2,2.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,1134066,Veljko Nikolić,2136,Aris Limassol,0,3,2.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,759567,Vlad Dragomir,2137,Pafos FC,0,2,2.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,1200798,Yerson Chacón,7797,AEK Larnaca,0,2,2.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,208583,Hrvoje Miličević,7797,AEK Larnaca,0,2,2.0,,2.0,1.0,,0.0
+2026-12-14,2026/2027,632065,Serge Tabekou,1075325,Krasava Ypsonas FC,0,3,2.0,,3.0,1.0,,0.0
+2026-12-14,2026/2027,939585,Giorgos Pontikos,154798,Omonia Aradippou,0,3,2.0,,3.0,2.0,,0.0
+2026-12-14,2026/2027,844428,Achraf El Bouchataoui,154798,Omonia Aradippou,0,3,1.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,281864,Aldair,8590,Nea Salamis,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,602306,Alessio Da Cruz,6243,Anorthosis,0,3,1.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,1250264,Alexandros Michail,8590,Nea Salamis,0,2,1.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,1108844,Álvaro Carrillo,8621,APOEL Nicosia,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,770175,Andreas Karo,2134,AEL Limassol,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,481496,Andreas Panayiotou,8590,Nea Salamis,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,938543,Andronikos Kakoullis,8044,Omonia Nicosia,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,1107175,Anestis Vlachomitros,1282231,Omonia 29 Maiou,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,1413301,Angelos Neofytou,8044,Omonia Nicosia,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,848399,Babacar Dione,6243,Anorthosis,0,2,1.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,773948,Braydon Manu,8590,Nea Salamis,0,2,1.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,361763,Bruno Gaspar,8003,Apollon Limassol,0,3,1.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,1329541,Constantinos Christou,5771,Olympiakos Nicosia,0,2,1.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,656367,Daniel Mancini,8621,APOEL Nicosia,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,656495,David Akintola,8044,Omonia Nicosia,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,614963,Dimitrios Chantakias,8044,Omonia Nicosia,0,2,1.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,592910,Dimitrios Limnios,8621,APOEL Nicosia,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,340790,Domen Črnigoj,1282231,Omonia 29 Maiou,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,282461,Enric Saborit,7797,AEK Larnaca,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,1309979,Evangelos Andreou,8003,Apollon Limassol,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,1656931,Facundo Perez,8621,APOEL Nicosia,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,1431817,François Mughe,2134,AEL Limassol,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,857348,Gabriel Furtado,6243,Anorthosis,0,3,1.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,1369232,Gabriel Maioli,8621,APOEL Nicosia,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,740961,Giannis Gerolemou,8590,Nea Salamis,0,2,1.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,1085024,Giánnis Kiakós,1075325,Krasava Ypsonas FC,0,3,1.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,680791,Giorgios Malekkides,8003,Apollon Limassol,0,3,1.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,1039551,Gustavo Assunção,8003,Apollon Limassol,0,5,1.0,,5.0,0.0,,0.0
+2026-12-14,2026/2027,734293,Hamza Čataković,2134,AEL Limassol,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,1719102,Ioannis Avramidis,8621,APOEL Nicosia,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,768321,Ivan Ljubic,8003,Apollon Limassol,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,1317096,Jaden Montnor,8044,Omonia Nicosia,0,4,1.0,,4.0,0.0,,0.0
+2026-12-14,2026/2027,699320,Jan Repas,7797,AEK Larnaca,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,730802,Jean Felipe,5771,Olympiakos Nicosia,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,769168,Jean-Kévin Duverne,8044,Omonia Nicosia,0,2,1.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,862306,João Tavares,2134,AEL Limassol,0,4,1.0,,4.0,0.0,,0.0
+2026-12-14,2026/2027,640227,Jorge Miramón,7797,AEK Larnaca,0,4,1.0,,4.0,0.0,,0.0
+2026-12-14,2026/2027,520670,Ken Sema,2137,Pafos FC,0,2,1.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,1244549,Kiprianos Irakleous,5771,Olympiakos Nicosia,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,1079218,Luís Santos,1282231,Omonia 29 Maiou,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,1219820,Marios Kokkinoftas,468676,Karmiotissa,0,3,1.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,643451,Marios Pechlivanis,5771,Olympiakos Nicosia,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,502569,Márk Tamás,5771,Olympiakos Nicosia,0,3,1.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,1213817,Mateja Bajunovic,468676,Karmiotissa,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,1786681,Oriyomi Lebi,2136,Aris Limassol,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,671829,Panagiotis Zachariou,1282231,Omonia 29 Maiou,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,714960,Petros Psychas,468676,Karmiotissa,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,780491,Rémi Oudin,2134,AEL Limassol,0,2,1.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,1002661,Rubén García,468676,Karmiotissa,0,5,1.0,,5.0,0.0,,0.0
+2026-12-14,2026/2027,282678,Rubén Pardo,1075325,Krasava Ypsonas FC,0,3,1.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,817310,Sebastián Ariel,154798,Omonia Aradippou,0,2,1.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,955407,Senou Coulibaly,8044,Omonia Nicosia,0,3,1.0,,3.0,0.0,,0.0
+2026-12-14,2026/2027,813771,Sergio González,8590,Nea Salamis,0,2,1.0,,2.0,0.0,,0.0
+2026-12-14,2026/2027,973727,Sven Köhler,7797,AEK Larnaca,0,4,1.0,,4.0,0.0,,0.0
+2026-12-14,2026/2027,815738,Tamás Kiss,6243,Anorthosis,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,560934,Vasilios Papafotis,1075325,Krasava Ypsonas FC,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,689130,Yannick Arthur Gomis,2134,AEL Limassol,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,289016,Yevhen Budnik,1075325,Krasava Ypsonas FC,0,1,1.0,,,0.0,,
+2026-12-14,2026/2027,1417079,Yoram Zague,2137,Pafos FC,0,1,1.0,,1.0,0.0,,0.0
+2026-12-14,2026/2027,561854,Issam Chebake,1075325,Krasava Ypsonas FC,0,2,1.0,,2.0,1.0,,0.0
+2026-12-14,2026/2027,1119951,Sérgio Conceição,2134,AEL Limassol,0,1,1.0,,1.0,1.0,,0.0
+2026-12-14,2026/2027,92666,Stevan Jovetić,2134,AEL Limassol,0,1,1.0,,,1.0,,
+2026-12-14,2026/2027,1194931,Jeremy van Mullem,154798,Omonia Aradippou,0,7,,,7.0,,,0.0
+2026-12-14,2026/2027,303360,Steeve Yago,2136,Aris Limassol,0,7,,,7.0,,,0.0
+2026-12-14,2026/2027,1123156,Christoforos Frantzis,5771,Olympiakos Nicosia,0,5,,,5.0,,,0.0
+2026-12-14,2026/2027,1006096,Charalambos Charalambous,2136,Aris Limassol,0,4,,,4.0,,,0.0
+2026-12-14,2026/2027,1213394,Evagoras Antoniou,2134,AEL Limassol,0,4,,,4.0,,,0.0
+2026-12-14,2026/2027,606158,Henrique Gomes,5771,Olympiakos Nicosia,0,4,,,4.0,,,0.0
+2026-12-14,2026/2027,539205,Matej Senić,1282231,Omonia 29 Maiou,0,4,,,4.0,,,0.0
+2026-12-14,2026/2027,560165,Samy Mmaee,2137,Pafos FC,0,4,,,4.0,,,0.0
+2026-12-14,2026/2027,1507440,Alex Opoku Sarfo,2136,Aris Limassol,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,1289639,Andreas Karamanolis,6243,Anorthosis,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,732292,Bruno Paz,5771,Olympiakos Nicosia,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,480907,Christos Wheeler,468676,Karmiotissa,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,52133,David Luiz,2137,Pafos FC,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,807323,Godswill Ekpolo,7797,AEK Larnaca,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,541551,Ivan Šunjić,2137,Pafos FC,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,651113,Josef Kvida,8003,Apollon Limassol,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,759565,Kristopher Da Graça,1075325,Krasava Ypsonas FC,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,1394618,Lysandros Papastylianou,1075325,Krasava Ypsonas FC,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,1418940,Mathías González,154798,Omonia Aradippou,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,355076,Nana Boateng,1075325,Krasava Ypsonas FC,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,862860,Panagiotis Artymatas,8590,Nea Salamis,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,1606169,Sadio Dembélé,468676,Karmiotissa,0,3,,,3.0,,,0.0
+2026-12-14,2026/2027,1525419,Alexandre Brito,2137,Pafos FC,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1366032,Alexandros Kaiafas,1282231,Omonia 29 Maiou,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1126336,Alexandros Lolis,5771,Olympiakos Nicosia,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1248595,Andreas Dimitriou,8590,Nea Salamis,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1720410,Andreas Georgiou,1075325,Krasava Ypsonas FC,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,527556,Brian Oliván,7797,AEK Larnaca,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,658539,Bruno Felipe,2137,Pafos FC,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,789314,Charalambos Aristotelous,1282231,Omonia 29 Maiou,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,215127,Connor Goldson,8003,Apollon Limassol,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1328850,Constantinos Pattichis,1282231,Omonia 29 Maiou,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1361872,David Lelle,2136,Aris Limassol,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,846971,Davor Zdravkovski,2134,AEL Limassol,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1043781,Eduardo Kunde,5771,Olympiakos Nicosia,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,700475,Georgios Christodoulou,8590,Nea Salamis,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1328828,Ivan Pankov,7797,AEK Larnaca,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1080211,Jeka,1075325,Krasava Ypsonas FC,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,666950,João Correia,2137,Pafos FC,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,281866,Jure Balkovec,8044,Omonia Nicosia,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,278840,Kevin Brobbey,1075325,Krasava Ypsonas FC,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1011104,Konstantinos Balogiannis,8003,Apollon Limassol,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1213395,Kypros Neofytou,2134,AEL Limassol,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1602136,Leonidas Konomis,8003,Apollon Limassol,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1602135,Marios Antoniou,1282231,Omonia 29 Maiou,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,672023,Minas Antoniou,154798,Omonia Aradippou,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,594905,Nassim Ouammou,468676,Karmiotissa,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1389557,Niko Havelka,154798,Omonia Aradippou,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,545026,Nikolas Ioannou,2137,Pafos FC,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1477702,Panagiotis Andreou,8044,Omonia Nicosia,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,110378,Panagiotis Tachtsidis,468676,Karmiotissa,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,745193,Stylianos Panteli,1282231,Omonia 29 Maiou,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1289352,Timipere Johnson Eboh,8590,Nea Salamis,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,867861,Xhuljo Tabaku,468676,Karmiotissa,0,2,,,2.0,,,0.0
+2026-12-14,2026/2027,1394283,Agapios Vrikkis,5771,Olympiakos Nicosia,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,670413,Alberto Varó,8590,Nea Salamis,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,2387076,Ali Sabrawi,6243,Anorthosis,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,634113,Aloïs Confais,8590,Nea Salamis,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1330137,Andreas Christofi,154798,Omonia Aradippou,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1525692,Andreas Christou,8044,Omonia Nicosia,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1188972,Andreas Chrysostomou,6243,Anorthosis,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1457734,Andreas Siikis,8003,Apollon Limassol,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,639163,Ángel García,8621,APOEL Nicosia,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1602138,Angelos Argyriou,468676,Karmiotissa,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,451966,Antonín Barák,8621,APOEL Nicosia,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1285527,Bruno Almeida,2134,AEL Limassol,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1072057,Danil Paroutis,2134,AEL Limassol,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1130182,Danny Henriques,154798,Omonia Aradippou,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,528873,David Goldar,2137,Pafos FC,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1384354,Diby Keita,1075325,Krasava Ypsonas FC,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1813932,Dmytro Melnichenko,1075325,Krasava Ypsonas FC,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,488196,Dominik Prokop,5771,Olympiakos Nicosia,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1605840,Elián Sosa,6243,Anorthosis,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,919916,Emanuel Aiwu,8003,Apollon Limassol,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,850083,Facundo García,1282231,Omonia 29 Maiou,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,889104,Francis Uzoho,1282231,Omonia 29 Maiou,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1022309,Gédéon Kalulu,6243,Anorthosis,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1094772,Giorgos Naoum,7797,AEK Larnaca,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1192591,Giorgos Nicolas Angelopoulos,8621,APOEL Nicosia,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,721694,Giorgos Papageorghiou,2134,AEL Limassol,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1399702,Giorgos Viktoros,8044,Omonia Nicosia,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,767713,Guga,2137,Pafos FC,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,361307,Gus Ledes,7797,AEK Larnaca,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1209305,Henry Bates Andreou,1282231,Omonia 29 Maiou,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,573782,Jairo Izquierdo,154798,Omonia Aradippou,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,290036,José Artiles,8590,Nea Salamis,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,564638,Juan Portales,1282231,Omonia 29 Maiou,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,688301,Kelechi Nwakali,1282231,Omonia 29 Maiou,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,528409,Kerim Mrabti,7797,AEK Larnaca,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,750829,Konstantinos Anthimou,154798,Omonia Aradippou,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1522537,Konstantinos Evripidou,154798,Omonia Aradippou,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,305791,Konstantinos Laifis,8621,APOEL Nicosia,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1178352,Konstantinos Venizelos,1075325,Krasava Ypsonas FC,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,874019,Kostas Pileas,7797,AEK Larnaca,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1659469,Lazar Maraš,2136,Aris Limassol,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1506843,Mamadou Sané,2136,Aris Limassol,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1164493,Marco Camus,1075325,Krasava Ypsonas FC,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1394714,Michalis Koumouris,154798,Omonia Aradippou,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,737045,Mihlali Mayambela,8044,Omonia Nicosia,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,264860,Mike van der Hoorn,7797,AEK Larnaca,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1290350,Morgan Brown,8003,Apollon Limassol,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,215390,Moses Odubajo,8044,Omonia Nicosia,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,937919,Nemanja Tosic,6243,Anorthosis,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1180556,Nikolaos Dosis,1075325,Krasava Ypsonas FC,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1727007,Panagiotis Angeli,1075325,Krasava Ypsonas FC,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,2172272,Pedro Sancho,5771,Olympiakos Nicosia,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,672721,Pêpê,2137,Pafos FC,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,243844,Phillipp Kühn,8003,Apollon Limassol,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,724909,Radosław Majecki,2137,Pafos FC,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,1869811,Robertos Rotis,8003,Apollon Limassol,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,798631,Simranjit Thandi,6243,Anorthosis,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,249299,Stavros Tsoukalas,1282231,Omonia 29 Maiou,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,186461,Theodosis Kyprou,468676,Karmiotissa,0,1,,,1.0,,,0.0
+2026-12-14,2026/2027,451941,Unai García,154798,Omonia Aradippou,0,1,,,1.0,,,0.0
